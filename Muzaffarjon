@@ -1,0 +1,6 @@
+git clone https://github.com/muzaffarjon09/sat-math-desmos-ai.git
+cd sat-math-desmos-ai
+echo "# SAT Math + Desmos AI" > README.md
+git add README.md
+git commit -m "Initial commit"
+git push -u origin main
